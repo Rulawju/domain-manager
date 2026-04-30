@@ -8,7 +8,7 @@
     "lint:fix": "eslint \"**/*.js\" --fix"
   },
   "dependencies": {
-    "@clerk/express": "^1.7.4",
+    "@clerk/express": "^1.7.79",
     "@layered/dns-records": "2.3.0",
     "@prisma/client": "6.11.1",
     "dotenv": "^17.0.1",
